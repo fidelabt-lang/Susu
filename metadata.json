@@ -1,0 +1,6 @@
+{
+  "name": "Adera Ledger — Rotating Savings & Payout Platform",
+  "description": "Commercial multi-tenant Equb, Chit Fund, and Susu rotating savings, cryptographically verifiable draws, fee ledger, and payout management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

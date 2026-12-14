@@ -1,0 +1,14 @@
+{
+  "name": "adera-ledger-windows-desktop",
+  "version": "1.0.0",
+  "description": "Windows desktop client shell for Adera Ledger pointing to the central PostgreSQL & Express API.",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "package:win": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}
